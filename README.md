@@ -1,22 +1,44 @@
-# blockchain_dev_assessment
+# Blockchain Developer Assessment
 
-Welcome to your new AlgoKit project!
+This project contains a modified smart contract using AlgoKit.
 
-This is your workspace root. A `workspace` in AlgoKit is an orchestrated collection of standalone projects (backends, smart contracts, frontend apps and etc).
+## Project Structure
 
-By default, `projects_root_path` parameter is set to `projects`. Which instructs AlgoKit CLI to create a new directory under `projects` directory when new project is instantiated via `algokit init` at the root of the workspace.
+- `projects/blockchain_dev_assessment/smart_contracts/hello_world/` - Contains the smart contract and deploy script
+- `projects/blockchain_dev_assessment/smart_contracts/hello_world/contract.py` - The modified smart contract
+- `projects/blockchain_dev_assessment/smart_contracts/hello_world/deploy_config.py` - The deploy script that calls the contract with the name "Satish"
 
-## Getting Started
+## Smart Contract
 
-To get started refer to `README.md` files in respective sub-projects in the `projects` directory.
+The smart contract has been modified to store a name in a box and return a greeting message.
 
-To learn more about algokit, visit [documentation](https://github.com/algorandfoundation/algokit-cli/blob/main/docs/algokit.md).
+### Deploy Script
 
-### GitHub Codespaces
+The deploy script calls the contract with the name "Satish" and stores it in the contract's box storage.
 
-To get started execute:
+## Localnet Testing
 
-1. `algokit generate devcontainer` - invoking this command from the root of this repository will create a `devcontainer.json` file with all the configuration needed to run this project in a GitHub codespace. [Run the repository inside a codespace](https://docs.github.com/en/codespaces/getting-started/quickstart) to get started.
-2. `algokit init` - invoke this command inside a github codespace to launch an interactive wizard to guide you through the process of creating a new AlgoKit project
+### App Call Transaction
 
-Powered by [Copier templates](https://copier.readthedocs.io/en/stable/).
+![App Call Transaction](images/app_call.png)
+
+### Box Storage Data
+
+![Box Storage](images/box.png)
+
+### Deploy Output
+
+![Deploy Output](images/deploy_config_output.png)
+
+## Testnet Deployment
+
+### Testnet App
+
+- **App ID**: 755477889
+- **Explorer**: [AlgoKit - Lora Testnet](https://lora.algokit.io/testnet/application/755477889)
+
+### Testnet Transaction
+
+- **Transaction ID**: LV422XG5PSSVPEMMD6IKXBPVMMFMLSUIQ7XVODS3QOYES7ZHRBJQ
+- **Explorer**: [AlgoKit - Lora Testnet Transaction](https://lora.algokit.io/testnet/transaction/LV422XG5PSSVPEMMD6IKXBPVMMFMLSUIQ7XVODS3QOYES7ZHRBJQ)
+
